@@ -1,0 +1,36 @@
+{
+    "chart_title": "Minutes Exercised This Week",
+    "data_points": [
+        {
+            "label": "Monday",
+            "value": 30
+        },
+        {
+            "label": "Tuesday",
+            "value": 45
+        },
+        {
+            "label": "Wednesday",
+            "value": 75
+        },
+	{
+            "label": "Thursday",
+            "value": 25
+        },
+	{
+            "label": "Friday",
+            "value": 30
+        },
+	{
+            "label": "Saturday",
+            "value": 75
+        },
+	{
+            "label": "Sunday",
+            "value": 60
+        }
+
+
+
+    ]
+}
